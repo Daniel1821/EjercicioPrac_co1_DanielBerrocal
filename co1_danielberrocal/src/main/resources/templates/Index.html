@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio - Biblioteca Virtual</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f3f3f3;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #004aad;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        .contenedor {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .texto {
+            width: 55%;
+        }
+
+        iframe, img {
+            width: 40%;
+            border-radius: 10px;
+        }
+
+        a {
+            background-color: #004aad;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        a:hover {
+            background-color: #0074e4;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📖 Bienvenido a la Biblioteca Virtual</h1>
+</header>
+
+<main>
+    <div class="contenedor">
+        <div class="texto">
+            <h2>Sobre Nosotros</h2>
+            <p>
+                Esta biblioteca virtual te permite explorar una amplia colección de libros,
+                agregar tus propios títulos, y gestionar toda la información desde un solo lugar.
+            </p>
+
+            <h3>Nuevo Libro Destacado</h3>
+            <p>
+                <b>Título:</b> El poder de la lectura<br>
+                <b>Autor:</b> Daniel Berrocal<br>
+                <b>Descripción:</b> Un viaje inspirador que muestra cómo la lectura puede cambiar nuestra forma de ver el mundo.
+            </p>
+
+            <a href="../libros">Ver catálogo de libros</a>
+        </div>
+
+        <!-- Puedes elegir entre imagen o video -->
+        <iframe width="400" height="250"
+                src="https://www.youtube.com/embed/xsK0x7d7zj4"
+                title="Importancia de la lectura"
+                frameborder="0"
+                allowfullscreen>
+        </iframe>
+    </div>
+</main>
+
+</body>
+</html>
